@@ -34,7 +34,7 @@
 
 Gothic Framework is a full-stack Go framework for building fast, modern web applications with the **GOTTH** stack: **Go**, **templ**, **TailwindCSS**, and **htmx**. It brings Next.js-style ergonomics to Go: file-based routing, static and ISR caching, image optimization, a WebAssembly client runtime, and one-command deploys to AWS or GCP.
 
-## 🧬 Go on both sides
+## <img src="https://raw.githubusercontent.com/gothicframework/.github/main/profile/assets/gopher.png" width="28" height="28" alt="Gopher" align="middle"> Go on both sides
 
 - **Server**: file-based routing, `RouteConfig` with `STATIC`, `ISR`, and `DYNAMIC`, a cache layer (CDN headers, in-memory, Redis, local files), and templ rendering.
 - **Browser**: `ClientSideState` is Go compiled to WebAssembly. The static core holds topics, durable page state, and the client runtime, and installs htmx inside the same WASM binary.
