@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/gothic-hero.webp" alt="Gothic Framework" width="100%">
+  <img src="https://raw.githubusercontent.com/gothicframework/.github/main/profile/assets/gothic-hero.webp" alt="Gothic Framework" width="100%">
 </p>
 
 <h1 align="center">Gothic Framework</h1>
